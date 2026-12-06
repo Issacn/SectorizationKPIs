@@ -1,0 +1,9 @@
+[general]
+name=SectorizationKPIs
+description=To Shows 3 KPIs with 1 glance on map study
+about=Get your csv InputFile updated with your own data and open in QGIS, remaining NRcell_KPI1,KPI2,KPI3 Shapefile need to be open in QGIS as well.
+    version=1.0
+qgisMinimumVersion=3.0
+author=ChinHoongYong
+email=nealchinhy@gmail.com
+icon=KPlogo.png
